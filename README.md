@@ -11,19 +11,12 @@
 Sou **Lucas Barbosa**, estudante de Ciência da Computação e Analista de TI na indústria metalúrgica. Desenvolvo agentes de IA, pipelines com LLMs, modelagem de dados e integrações entre sistemas industriais (`MES ↔ ERP`), com foco em substituir trabalho manual por processos automatizados e auditáveis.
 
 - **Foco atual:** Python, LLMs, Banco de Dados, agentes com RAG e extração estruturada de documentos.
-- **Atuação profissional:** Integração `LiveMES ↔ TOTVS Protheus`, automações e aplicações internas.
-- **Formação:** Ciência da Computação (CEUNSP) e bootcamp *Product Builder* (atuação como Product Owner).
+- **Formação:** Ciência da Computação (CEUNSP).
 - **Certificação:** *Oracle Cloud Infrastructure AI Foundations Associate* (2026).
 
 ### Tecnologias
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
 
 ### Contato
 
@@ -40,19 +33,12 @@ Sou **Lucas Barbosa**, estudante de Ciência da Computação e Analista de TI na
 I am **Lucas Barbosa**, a Computer Science student and IT Analyst in the metallurgical industry. I build AI agents, LLM pipelines, database architectures, and integrations between industrial systems (`MES ↔ ERP`), focused on replacing manual work with automated, auditable processes.
 
 - **Current focus:** Python, LLMs, Databases, RAG agents, and structured document extraction.
-- **Professional experience:** `LiveMES ↔ TOTVS Protheus` integration, automations, and internal applications.
-- **Education:** Computer Science (CEUNSP) and *Product Builder* bootcamp (acting as Product Owner).
+- **Education:** Computer Science (CEUNSP).
 - **Certification:** *Oracle Cloud Infrastructure AI Foundations Associate* (2026).
 
 #### Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
 
 #### Contact
 

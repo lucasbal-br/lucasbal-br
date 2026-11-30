@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lucas Barbosa — Portfólio</title>
-<meta name="description" content="Portfólio de Lucas Barbosa — Estudante de Ciência da Computação (CEUNSP Salto) com foco de estudo em Python, LLMs, Banco de Dados, AI Engineering e Integração de Sistemas.">
+<meta name="description" content="Portfólio de Lucas Barbosa — Estudante de Ciência da Computação (CEUNSP Salto) em busca de estágio em TI.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
@@ -146,7 +146,7 @@ nav a:hover{color:var(--text)}
   border-radius:999px;
   margin-bottom:20px;
 }
-h1{font-size:clamp(34px,4.8vw,52px);font-weight:800;margin-bottom:16px}
+h1{font-size:clamp(34px,4.8vw,52px);font-weight:800;margin-bottom:18px}
 h1 em{
   font-style:normal;
   color:var(--primary-bright);
@@ -154,14 +154,6 @@ h1 em{
   text-decoration-color:var(--accent);
   text-decoration-thickness:4px;
   text-underline-offset:6px;
-}
-.stack-line{
-  font-family:'Sora',sans-serif;
-  font-size:15px;
-  font-weight:700;
-  color:var(--accent-bright);
-  margin:0 0 18px;
-  letter-spacing:.01em;
 }
 .lead{
   font-size:17px;
@@ -362,10 +354,9 @@ footer{
   <div class="wrap">
     <div class="hero">
       <div>
-        <span class="eyebrow">CEUNSP Salto · Conclusão em Dez/2029</span>
-        <h1>Estudante de <em>Ciência da Computação</em>.</h1>
-        <p class="stack-line">Python • LLMs • Banco de Dados • AI Engineering • Integração de Sistemas</p>
-        <p class="lead">Em transição para a área de Tecnologia e em busca de estágio em TI. Tenho conhecimentos acadêmicos e prática de estudos em programação, dados, inteligência artificial aplicada e integração entre aplicações.</p>
+        <span class="eyebrow">Ciência da Computação · CEUNSP Salto</span>
+        <h1>Estudante de computação em busca de <em>estágio em TI</em>.</h1>
+        <p class="lead">Estudante de Ciência da Computação no CEUNSP Salto (conclusão em dez/2029), em desenvolvimento na área de Tecnologia. Tenho conhecimentos acadêmicos em desenvolvimento web, programação, bancos de dados e prototipação de interfaces.</p>
         <div class="actions">
           <a class="btn main" href="https://www.linkedin.com/in/lucas-barbosa-92677a345/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a class="btn ghost" href="https://github.com/lucasbal-br" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -377,7 +368,7 @@ footer{
           <img class="avatar-photo" src="imagem/foto.jpg" alt="Foto de Lucas Barbosa">
           <div>
             <h3>Lucas Barbosa</h3>
-            <p>Estudante de Ciência da Computação · Boituva / Salto, SP</p>
+            <p>Boituva / Salto, SP · Estágio em TI</p>
           </div>
         </div>
       </aside>
@@ -392,7 +383,7 @@ footer{
       <h2>Quem sou eu</h2>
     </div>
     <div class="about-box">
-      Sou estudante de <strong>Ciência da Computação</strong> no CEUNSP Salto e busco minha primeira oportunidade de estágio em <strong>Tecnologia da Informação</strong> para aprender na prática e contribuir com a equipe. Direciono meus estudos para <strong>Python, LLMs, Banco de Dados, AI Engineering e Integração de Sistemas</strong>, além de praticar inglês diariamente.
+      Estou em transição para a área de <strong>Tecnologia da Informação</strong>, buscando minha primeira oportunidade de estágio para aprender na prática e evoluir com a equipe. Na faculdade, tenho estudado <strong>Python, Linguagem C, Banco de Dados, Design Profissional e Front-end</strong>, além de praticar inglês diariamente.
     </div>
   </div>
 </section>
@@ -400,32 +391,32 @@ footer{
 <section id="estudos">
   <div class="wrap">
     <div class="sec-head">
-      <div class="label">Foco Técnico</div>
-      <h2>O que venho estudando</h2>
+      <div class="label">O que já estudei</div>
+      <h2>Áreas de estudo na graduação</h2>
     </div>
 
     <div class="studies-grid">
       <article class="study-card">
         <h3>Python</h3>
-        <p>Base de programação, manipulação de dados, automação de tarefas, consumo de APIs e lógica aplicada.</p>
+        <p>Estudo de lógica de programação, estruturas de controle, listas, funções e resolução de problemas no dia a dia.</p>
         <div class="tags">
           <span class="tag">Lógica</span>
-          <span class="tag">Scripts & APIs</span>
+          <span class="tag">Scripts</span>
         </div>
       </article>
 
       <article class="study-card">
-        <h3>LLMs</h3>
-        <p>Estudo de modelos de linguagem, engenharia de prompts, estruturação de contexto e uso prático em fluxos de trabalho.</p>
+        <h3>Linguagem C</h3>
+        <p>Base de programação estruturada, variáveis, laços, condicionais, vetores e raciocínio algorítmico na faculdade.</p>
         <div class="tags">
-          <span class="tag">Prompts</span>
-          <span class="tag">Contexto</span>
+          <span class="tag">Algoritmos</span>
+          <span class="tag">Fundamentos</span>
         </div>
       </article>
 
       <article class="study-card">
         <h3>Banco de Dados</h3>
-        <p>Modelagem relacional, tabelas e consultas SQL com SQLite, além de noções de bancos NoSQL como MongoDB.</p>
+        <p>Modelagem de dados, tabelas e relacionamentos, consultas SQL com SQLite e noções de bancos NoSQL como MongoDB.</p>
         <div class="tags">
           <span class="tag">SQL / SQLite</span>
           <span class="tag">MongoDB</span>
@@ -434,12 +425,93 @@ footer{
       </article>
 
       <article class="study-card">
-        <h3>AI Engineering</h3>
-        <p>Fundamentos de construção de soluções com IA aplicada, organização de pipelines simples e integração de modelos a sistemas.</p>
+        <h3>Design Profissional</h3>
+        <p>Criação de layouts, hierarquia visual, identidade e prototipação de telas com foco em clareza e boa experiência.</p>
         <div class="tags">
-          <span class="tag">IA Aplicada</span>
-          <span class="tag">Pipelines</span>
+          <span class="tag">Figma</span>
+          <span class="tag">UI / Layout</span>
         </div>
       </article>
 
-      <article class="
+      <article class="study-card">
+        <h3>Front-end</h3>
+        <p>Construção de páginas web responsivas, organização visual e interações básicas para o navegador.</p>
+        <div class="tags">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">JavaScript</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="competencias" class="alt-band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="label">Competências</div>
+      <h2>Base em evolução</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Front-end & Design</h3>
+        <div class="tags">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Design Profissional</span>
+          <span class="tag">Figma</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>Programação & Dados</h3>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">Linguagem C</span>
+          <span class="tag">Banco de Dados</span>
+          <span class="tag">SQL / SQLite</span>
+          <span class="tag">MongoDB</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>Ferramentas & Idiomas</h3>
+        <div class="tags">
+          <span class="tag">Git & GitHub</span>
+          <span class="tag">VS Code</span>
+          <span class="tag">Português</span>
+          <span class="tag">Inglês (Estudo diário)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="wrap">
+    <div class="contact-box">
+      <h2>Vamos conversar?</h2>
+      <p>Disponível para oportunidades de estágio em TI na região.</p>
+      <div class="contact-actions">
+        <a class="btn main" href="https://www.linkedin.com/in/lucas-barbosa-92677a345/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn white-outline" href="https://github.com/lucasbal-br" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Lucas Barbosa · CEUNSP Salto</div>
+</footer>
+
+<script>
+const toggleBtn = document.getElementById('themeToggle');
+const root = document.documentElement;
+
+toggleBtn.addEventListener('click', () => {
+  const isDark = root.getAttribute('data-theme') !== 'light';
+  root.setAttribute('data-theme', isDark ? 'light' : 'dark');
+  toggleBtn.textContent = isDark ? 'Tema Escuro' : 'Tema Claro';
+});
+</script>
+</body>
+</html>

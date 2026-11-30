@@ -15,13 +15,6 @@ Sou **Lucas Barbosa**, estudante de Ciência da Computação e Analista de TI na
 - **Formação:** Ciência da Computação (CEUNSP) e bootcamp *Product Builder* (atuação como Product Owner).
 - **Certificação:** *Oracle Cloud Infrastructure AI Foundations Associate* (2026).
 
-### Projetos
-
-| Projeto | Descrição | Stack |
-|---|---|---|
-| [**Simples Assim**](https://github.com/oLuisFelipeFerreira/ChatBot-Agent) | Assistente de direito empresarial baseado em RAG. Responde com base em legislação oficial, indica arquivo e página de origem e recusa perguntas fora da base de conhecimento. Uma avaliação automatizada com 15 perguntas elevou a precisão das citações de **78% para 100%**. Publicado na Oracle Cloud. | Python · LangChain · FastAPI · OCI |
-| [**MediFlow**](https://github.com/No-Country-simulation/G10-BRASIL-EQUIPO-3) | Projeto do *Hackathon ONE* (Oracle + Alura + NoCountry). Agente que classifica, extrai e roteia documentos clínicos, encaminhando para revisão humana conforme o *score* de confiança. **Atuação como Arquiteto de Software.** | Python · LangGraph · Pydantic · OCI Object Storage |
-
 ### Tecnologias
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -50,13 +43,6 @@ I am **Lucas Barbosa**, a Computer Science student and IT Analyst in the metallu
 - **Professional experience:** `LiveMES ↔ TOTVS Protheus` integration, automations, and internal applications.
 - **Education:** Computer Science (CEUNSP) and *Product Builder* bootcamp (acting as Product Owner).
 - **Certification:** *Oracle Cloud Infrastructure AI Foundations Associate* (2026).
-
-#### Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**Simples Assim**](https://github.com/oLuisFelipeFerreira/ChatBot-Agent) | RAG-based assistant for Brazilian business law. Answers from official legislation, cites source file and page, and declines out-of-scope questions. An automated evaluation with 15 questions raised citation accuracy from **78% to 100%**. Deployed on Oracle Cloud. | Python · LangChain · FastAPI · OCI |
-| [**MediFlow**](https://github.com/No-Country-simulation/G10-BRASIL-EQUIPO-3) | *Hackathon ONE* project (Oracle + Alura + NoCountry). Agent that classifies, extracts, and routes clinical documents, escalating to human review based on confidence score. **Role: Software Architect.** | Python · LangGraph · Pydantic · OCI Object Storage |
 
 #### Tech Stack
 
